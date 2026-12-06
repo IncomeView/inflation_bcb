@@ -126,8 +126,7 @@ O projeto evolui da coleta de dados para análises econômicas em múltiplos ní
 |Grupos|Contribuição|Dispersão|Alimentação fora do domicílio|SELIC Over|
 |Subgrupos|Impacto|Concentração|Serviços|Correlações entre inflação e juros|
 |Itens|Hierarquia completa|Persistência|Bens industriais||
-|Subitens||Momentum|Preços monitorados||
-||Pressões inflacionárias||
+|Subitens|Pressões inflacionárias|Momentum|Preços monitorados||
 
 
 
