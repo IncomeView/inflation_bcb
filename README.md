@@ -120,38 +120,16 @@ Analíticas     Relatórios       Dashboards
 
 O projeto evolui da coleta de dados para análises econômicas em múltiplos níveis.
 
-- **Inflação**
-    - IPCA Geral
-    - Grupos
-    - Subgrupos
-    - Itens
-    - Subitens
+|Inflação|Decomposição|Dinâmica Inflacionária|Blocos Macroeconômicos|Política Monetária|
+|-|-|-|-|-|
+|IPCA Geral|Reconstrução do IPCA|Difusão|Alimentação no domicílio|SELIC Meta|
+|Grupos|Contribuição|Dispersão|Alimentação fora do domicílio|SELIC Over|
+|Subgrupos|Impacto|Concentração|Serviços|Correlações entre inflação e juros|
+|Itens|Hierarquia completa|Persistência|Bens industriais||
+|Subitens||Momentum|Preços monitorados||
+||Pressões inflacionárias||
 
-- **Decomposição**
-    - Reconstrução do IPCA
-    - Contribuição
-    - Impacto
-    - Hierarquia completa
 
-- **Dinâmica Inflacionária**
-    - Difusão
-    - Dispersão
-    - Concentração
-    - Persistência
-    - Momentum
-    - Pressões inflacionárias
-
-- **Blocos Macroeconômicos**
-    - Alimentação no domicílio
-    - Alimentação fora do domicílio
-    - Serviços
-    - Bens industriais
-    - Preços monitorados
-
-- **Política Monetária**
-    - SELIC Meta
-    - SELIC Over
-    - Correlações entre inflação e juros
 
 <br>
 
@@ -288,24 +266,12 @@ O projeto evolui da coleta de dados para análises econômicas em múltiplos ní
 
 O projeto implementa mecanismos de proteção e validação da informação.
 
-- **Qualidade de Código**
-
-    - Ruff
-    - Black
-    - Pre-Commit
-
-- **Testes**
-
-    - Testes unitários
-    - Testes estruturais
-    - Testes de qualidade dos dados
-
-- **Operação**
-
-    - `validate_df()`
-    - `safe_replace()`
-    - `health_check()`
-    - `audit()`
+|Qualidade de Código|Testes|Operação|
+|-|-|-|
+|Ruff|Testes unitários|`validate_df()`|
+|Black|Testes estruturais|`safe_replace()`|
+|Pre-Commit|Testes de qualidade dos dados|`health_check()`|
+|||`audit()`|
 
 <br>
 
@@ -371,30 +337,14 @@ quarto render
 
 ## 📈 Evolução Planejada
 
-- **Analytics**
+|Analytics|Econometria|Machine Learning|Visualização|
+|-|-|-|-|
+|Núcleos de inflação|VAR|Forecasting de inflação|Dashboards executivos|
+|Índices de difusão avançados|VECM|Modelos híbridos|Monitoramento contínuo|
+|Indicadores proprietários|Cointegração|Feature Engineering macroeconômico|Relatórios automáticos|
+||Curva de Phillips|||
 
-    - Núcleos de inflação
-    - Índices de difusão avançados
-    - Indicadores proprietários
 
-- **Econometria**
-
-    - VAR
-    - VECM
-    - Cointegração
-    - Curva de Phillips
-
-- **Machine Learning**
-
-    - Forecasting de inflação
-    - Modelos híbridos
-    - Feature Engineering macroeconômico
-
-- **Visualização**
-
-    - Dashboards executivos
-    - Monitoramento contínuo
-    - Relatórios automáticos
 
 <br>
 
